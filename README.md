@@ -13,7 +13,7 @@ Free games and a practice terminal for **[TechTales by Naveen](https://www.youtu
 
 ## Want to learn more?
 
-The daily notes and the exercises for your laptop are in **[90 Days of DevOps](https://github.com/TechTales-by-Naveen/90-days-of-devops)**.
+The daily notes are in **[90 Days of DevOps](https://github.com/TechTales-by-Naveen/90-days-of-devops)**.
 
 - YouTube: [@TechTales_by_Naveen](https://www.youtube.com/@TechTales_by_Naveen)
 - Instagram: [@techtales_by_naveen](https://www.instagram.com/techtales_by_naveen)
